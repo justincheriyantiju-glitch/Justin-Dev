@@ -5,8 +5,8 @@
 💻 Student Developer  
 🤖 Interested in AI, Robotics, and Technology  
 🐧 Linux + Windows user  
-📚 Currently learning Python and C++  
-
+📚 Currently learning Python   
+👨‍💻 Know C++
 ## 🛠️ Tools I Use
 
 - VS Code
