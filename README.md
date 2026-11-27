@@ -25,13 +25,15 @@
 
 A collection of websites and experiments I've built and published.
 
-Project| Description| Live Demo
-🔥 DOOMIT – Hellgate| Web project| "Visit" (https://justincheriyantiju-glitch.github.io/DOOMIT-Hellgate/)
-📊 DATASCOPE| Financial analytics and reporting dashboard| "Visit" (https://justincheriyantiju-glitch.github.io/datascope-analytics/)
-🎙️ VOXORA| Web project| "Visit" (https://justincheriyantiju-glitch.github.io/voxora/)
-🖥️ SCREENLAB| Web project| "Visit" (https://justincheriyantiju-glitch.github.io/screenlab/)
-🔐 KRYPTIX CONVERT| File conversion project| "Visit" (https://justincheriyantiju-glitch/kryptix-convert/)
-📚 BOOK STORE| Online bookstore project| "Visit" (https://justincheriyantiju-glitch.github.io/book-store/)
+| Project | Description | Live Web |
+| :--- | :--- | :--- |
+| 🔥 DOOMIT – Hellgate | Web project | [Visit](https://justincheriyantiju-glitch.github.io/DOOMIT-Hellgate/) |
+| 📊 DATASCOPE | Financial analytics and reporting dashboard | [Visit](https://justincheriyantiju-glitch.github.io/datascope-analytics/) |
+| 🎙️ VOXORA | Web project | [Visit](https://justincheriyantiju-glitch.github.io/voxora/) |
+| 🖥️ SCREENLAB | Web project | [Visit](https://justincheriyantiju-glitch.github.io/screenlab/) |
+| 🔐 KRYPTIX CONVERT | File conversion project | [Visit](https://justincheriyantiju-glitch/kryptix-convert/) |
+| 📚 BOOK STORE | Online bookstore project | [Visit](https://justincheriyantiju-glitch.github.io/book-store/) |
+
 
 ---
 
